@@ -1,9 +1,9 @@
 /*
  * 3(a). Write a program to simulate the working of a queue of integers
  * using an array. Provide the following operations:
- * a. Insert
- * b. Delete
- * c. Display
+ * (a) Insert
+ * (b) Delete
+ * (c) Display
  * Print appropriate messages for queue empty and queue overflow conditions.
  */
 
